@@ -9,6 +9,11 @@ Lightweight Joomla 6 component for generating optimized article-ready images for
 
 DevArt Article Photo helps editors quickly prepare clean, lightweight, properly sized article images directly inside Joomla with a fast, secure, and efficient workflow built for modern newsroom production environments.
 
+IMPORTANT — Product consolidation (August 2026)
+DevArt Article Photo has been integrated into DevArt Article Tools as a child component (com_devartarticletools_photo), starting with Article Tools 2.1.0.
+This standalone listing is no longer maintained. New features, fixes, and Joomla updates are released only through DevArt Article Tools (pkg_devartarticletools).
+Existing installations of the standalone Article Photo package may continue to work, but we recommend planning a move to DevArt Article Tools for ongoing support. Article Tools detects legacy DevArt Article Photo installs and provides optional migration guidance; legacy products are never removed automatically.
+For new sites, install DevArt Article Tools instead of this standalone extension.
 ---
 
 ## Overview
