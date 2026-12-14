@@ -1,8 +1,10 @@
-# DevArt Article Photo for Joomla
+# DevArt Article Photo
+
+> **Retired.** This extension is no longer maintained. Use [DevArt Article Tools](https://github.com/devartgr/devart-articletools) instead.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-green)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 ![Release](https://img.shields.io/badge/Version-1.0.3-orange)
 
 Lightweight Joomla 6 component for generating optimized article-ready images for news, editorial, magazine, and high-traffic publishing websites.
@@ -217,7 +219,7 @@ DevArt Article Photo supports Joomla native updates through GitHub.
 
 Update server:
 
-`https://raw.githubusercontent.com/devartgr/joomla-devart-articlephoto/main/update.xml`
+`https://raw.githubusercontent.com/devartgr/devart-articlephoto/main/update.xml`
 
 After installation:
 
@@ -292,10 +294,13 @@ https://devart.gr
 
 GitHub Repository:
 
-https://github.com/devartgr/joomla-devart-articlephoto
+https://github.com/devartgr/devart-articlephoto
 
 ---
 
 ## License
 
 GNU General Public License v3 or later
+
+DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.  
+Joomla! is a registered trademark of Open Source Matters, Inc.
